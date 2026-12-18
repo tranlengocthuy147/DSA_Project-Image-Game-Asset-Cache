@@ -1,0 +1,1442 @@
+[
+    {
+        "asset_id": "A001",
+        "size_bytes": 897024,
+        "fetch_cost": 876.00,
+        "simulated_delay_ms": 48.80
+    },
+    {
+        "asset_id": "A002",
+        "size_bytes": 932864,
+        "fetch_cost": 911.00,
+        "simulated_delay_ms": 50.55
+    },
+    {
+        "asset_id": "A003",
+        "size_bytes": 735232,
+        "fetch_cost": 718.00,
+        "simulated_delay_ms": 40.90
+    },
+    {
+        "asset_id": "A004",
+        "size_bytes": 882688,
+        "fetch_cost": 862.00,
+        "simulated_delay_ms": 48.10
+    },
+    {
+        "asset_id": "A005",
+        "size_bytes": 162816,
+        "fetch_cost": 159.00,
+        "simulated_delay_ms": 12.95
+    },
+    {
+        "asset_id": "A006",
+        "size_bytes": 983040,
+        "fetch_cost": 960.00,
+        "simulated_delay_ms": 53.00
+    },
+    {
+        "asset_id": "A007",
+        "size_bytes": 163840,
+        "fetch_cost": 160.00,
+        "simulated_delay_ms": 13.00
+    },
+    {
+        "asset_id": "A008",
+        "size_bytes": 479232,
+        "fetch_cost": 468.00,
+        "simulated_delay_ms": 28.40
+    },
+    {
+        "asset_id": "A009",
+        "size_bytes": 660480,
+        "fetch_cost": 645.00,
+        "simulated_delay_ms": 37.25
+    },
+    {
+        "asset_id": "A010",
+        "size_bytes": 163840,
+        "fetch_cost": 160.00,
+        "simulated_delay_ms": 13.00
+    },
+    {
+        "asset_id": "A011",
+        "size_bytes": 798720,
+        "fetch_cost": 780.00,
+        "simulated_delay_ms": 44.00
+    },
+    {
+        "asset_id": "A012",
+        "size_bytes": 954368,
+        "fetch_cost": 932.00,
+        "simulated_delay_ms": 51.60
+    },
+    {
+        "asset_id": "A013",
+        "size_bytes": 1030144,
+        "fetch_cost": 1006.00,
+        "simulated_delay_ms": 55.30
+    },
+    {
+        "asset_id": "A014",
+        "size_bytes": 823296,
+        "fetch_cost": 804.00,
+        "simulated_delay_ms": 45.20
+    },
+    {
+        "asset_id": "A015",
+        "size_bytes": 188416,
+        "fetch_cost": 184.00,
+        "simulated_delay_ms": 14.20
+    },
+    {
+        "asset_id": "A016",
+        "size_bytes": 211968,
+        "fetch_cost": 207.00,
+        "simulated_delay_ms": 15.35
+    },
+    {
+        "asset_id": "A017",
+        "size_bytes": 270336,
+        "fetch_cost": 264.00,
+        "simulated_delay_ms": 18.20
+    },
+    {
+        "asset_id": "A018",
+        "size_bytes": 944128,
+        "fetch_cost": 922.00,
+        "simulated_delay_ms": 51.10
+    },
+    {
+        "asset_id": "A019",
+        "size_bytes": 274432,
+        "fetch_cost": 268.00,
+        "simulated_delay_ms": 18.40
+    },
+    {
+        "asset_id": "A020",
+        "size_bytes": 275456,
+        "fetch_cost": 269.00,
+        "simulated_delay_ms": 18.45
+    },
+    {
+        "asset_id": "A021",
+        "size_bytes": 556032,
+        "fetch_cost": 543.00,
+        "simulated_delay_ms": 32.15
+    },
+    {
+        "asset_id": "A022",
+        "size_bytes": 200704,
+        "fetch_cost": 196.00,
+        "simulated_delay_ms": 14.80
+    },
+    {
+        "asset_id": "A023",
+        "size_bytes": 791552,
+        "fetch_cost": 773.00,
+        "simulated_delay_ms": 43.65
+    },
+    {
+        "asset_id": "A024",
+        "size_bytes": 845824,
+        "fetch_cost": 826.00,
+        "simulated_delay_ms": 46.30
+    },
+    {
+        "asset_id": "A025",
+        "size_bytes": 185344,
+        "fetch_cost": 181.00,
+        "simulated_delay_ms": 14.05
+    },
+    {
+        "asset_id": "A026",
+        "size_bytes": 496640,
+        "fetch_cost": 485.00,
+        "simulated_delay_ms": 29.25
+    },
+    {
+        "asset_id": "A027",
+        "size_bytes": 674816,
+        "fetch_cost": 659.00,
+        "simulated_delay_ms": 37.95
+    },
+    {
+        "asset_id": "A028",
+        "size_bytes": 782336,
+        "fetch_cost": 764.00,
+        "simulated_delay_ms": 43.20
+    },
+    {
+        "asset_id": "A029",
+        "size_bytes": 117760,
+        "fetch_cost": 115.00,
+        "simulated_delay_ms": 10.75
+    },
+    {
+        "asset_id": "A030",
+        "size_bytes": 626688,
+        "fetch_cost": 612.00,
+        "simulated_delay_ms": 35.60
+    },
+    {
+        "asset_id": "A031",
+        "size_bytes": 819200,
+        "fetch_cost": 800.00,
+        "simulated_delay_ms": 45.00
+    },
+    {
+        "asset_id": "A032",
+        "size_bytes": 600064,
+        "fetch_cost": 586.00,
+        "simulated_delay_ms": 34.30
+    },
+    {
+        "asset_id": "A033",
+        "size_bytes": 881664,
+        "fetch_cost": 861.00,
+        "simulated_delay_ms": 48.05
+    },
+    {
+        "asset_id": "A034",
+        "size_bytes": 463872,
+        "fetch_cost": 453.00,
+        "simulated_delay_ms": 27.65
+    },
+    {
+        "asset_id": "A035",
+        "size_bytes": 808960,
+        "fetch_cost": 790.00,
+        "simulated_delay_ms": 44.50
+    },
+    {
+        "asset_id": "A036",
+        "size_bytes": 849920,
+        "fetch_cost": 830.00,
+        "simulated_delay_ms": 46.50
+    },
+    {
+        "asset_id": "A037",
+        "size_bytes": 196608,
+        "fetch_cost": 192.00,
+        "simulated_delay_ms": 14.60
+    },
+    {
+        "asset_id": "A038",
+        "size_bytes": 1006592,
+        "fetch_cost": 983.00,
+        "simulated_delay_ms": 54.15
+    },
+    {
+        "asset_id": "A039",
+        "size_bytes": 503808,
+        "fetch_cost": 492.00,
+        "simulated_delay_ms": 29.60
+    },
+    {
+        "asset_id": "A040",
+        "size_bytes": 566272,
+        "fetch_cost": 553.00,
+        "simulated_delay_ms": 32.65
+    },
+    {
+        "asset_id": "A041",
+        "size_bytes": 88064,
+        "fetch_cost": 86.00,
+        "simulated_delay_ms": 9.30
+    },
+    {
+        "asset_id": "A042",
+        "size_bytes": 275456,
+        "fetch_cost": 269.00,
+        "simulated_delay_ms": 18.45
+    },
+    {
+        "asset_id": "A043",
+        "size_bytes": 472064,
+        "fetch_cost": 461.00,
+        "simulated_delay_ms": 28.05
+    },
+    {
+        "asset_id": "A044",
+        "size_bytes": 770048,
+        "fetch_cost": 752.00,
+        "simulated_delay_ms": 42.60
+    },
+    {
+        "asset_id": "A045",
+        "size_bytes": 630784,
+        "fetch_cost": 616.00,
+        "simulated_delay_ms": 35.80
+    },
+    {
+        "asset_id": "A046",
+        "size_bytes": 77824,
+        "fetch_cost": 76.00,
+        "simulated_delay_ms": 8.80
+    },
+    {
+        "asset_id": "A047",
+        "size_bytes": 662528,
+        "fetch_cost": 647.00,
+        "simulated_delay_ms": 37.35
+    },
+    {
+        "asset_id": "A048",
+        "size_bytes": 1047552,
+        "fetch_cost": 1023.00,
+        "simulated_delay_ms": 56.15
+    },
+    {
+        "asset_id": "A049",
+        "size_bytes": 340992,
+        "fetch_cost": 333.00,
+        "simulated_delay_ms": 21.65
+    },
+    {
+        "asset_id": "A050",
+        "size_bytes": 545792,
+        "fetch_cost": 533.00,
+        "simulated_delay_ms": 31.65
+    },
+    {
+        "asset_id": "A051",
+        "size_bytes": 242688,
+        "fetch_cost": 237.00,
+        "simulated_delay_ms": 16.85
+    },
+    {
+        "asset_id": "A052",
+        "size_bytes": 604160,
+        "fetch_cost": 590.00,
+        "simulated_delay_ms": 34.50
+    },
+    {
+        "asset_id": "A053",
+        "size_bytes": 230400,
+        "fetch_cost": 225.00,
+        "simulated_delay_ms": 16.25
+    },
+    {
+        "asset_id": "A054",
+        "size_bytes": 257024,
+        "fetch_cost": 251.00,
+        "simulated_delay_ms": 17.55
+    },
+    {
+        "asset_id": "A055",
+        "size_bytes": 989184,
+        "fetch_cost": 966.00,
+        "simulated_delay_ms": 53.30
+    },
+    {
+        "asset_id": "A056",
+        "size_bytes": 1029120,
+        "fetch_cost": 1005.00,
+        "simulated_delay_ms": 55.25
+    },
+    {
+        "asset_id": "A057",
+        "size_bytes": 700416,
+        "fetch_cost": 684.00,
+        "simulated_delay_ms": 39.20
+    },
+    {
+        "asset_id": "A058",
+        "size_bytes": 215040,
+        "fetch_cost": 210.00,
+        "simulated_delay_ms": 15.50
+    },
+    {
+        "asset_id": "A059",
+        "size_bytes": 207872,
+        "fetch_cost": 203.00,
+        "simulated_delay_ms": 15.15
+    },
+    {
+        "asset_id": "A060",
+        "size_bytes": 111616,
+        "fetch_cost": 109.00,
+        "simulated_delay_ms": 10.45
+    },
+    {
+        "asset_id": "A061",
+        "size_bytes": 381952,
+        "fetch_cost": 373.00,
+        "simulated_delay_ms": 23.65
+    },
+    {
+        "asset_id": "A062",
+        "size_bytes": 818176,
+        "fetch_cost": 799.00,
+        "simulated_delay_ms": 44.95
+    },
+    {
+        "asset_id": "A063",
+        "size_bytes": 687104,
+        "fetch_cost": 671.00,
+        "simulated_delay_ms": 38.55
+    },
+    {
+        "asset_id": "A064",
+        "size_bytes": 437248,
+        "fetch_cost": 427.00,
+        "simulated_delay_ms": 26.35
+    },
+    {
+        "asset_id": "A065",
+        "size_bytes": 172032,
+        "fetch_cost": 168.00,
+        "simulated_delay_ms": 13.40
+    },
+    {
+        "asset_id": "A066",
+        "size_bytes": 569344,
+        "fetch_cost": 556.00,
+        "simulated_delay_ms": 32.80
+    },
+    {
+        "asset_id": "A067",
+        "size_bytes": 330752,
+        "fetch_cost": 323.00,
+        "simulated_delay_ms": 21.15
+    },
+    {
+        "asset_id": "A068",
+        "size_bytes": 167936,
+        "fetch_cost": 164.00,
+        "simulated_delay_ms": 13.20
+    },
+    {
+        "asset_id": "A069",
+        "size_bytes": 872448,
+        "fetch_cost": 852.00,
+        "simulated_delay_ms": 47.60
+    },
+    {
+        "asset_id": "A070",
+        "size_bytes": 894976,
+        "fetch_cost": 874.00,
+        "simulated_delay_ms": 48.70
+    },
+    {
+        "asset_id": "A071",
+        "size_bytes": 658432,
+        "fetch_cost": 643.00,
+        "simulated_delay_ms": 37.15
+    },
+    {
+        "asset_id": "A072",
+        "size_bytes": 971776,
+        "fetch_cost": 949.00,
+        "simulated_delay_ms": 52.45
+    },
+    {
+        "asset_id": "A073",
+        "size_bytes": 983040,
+        "fetch_cost": 960.00,
+        "simulated_delay_ms": 53.00
+    },
+    {
+        "asset_id": "A074",
+        "size_bytes": 861184,
+        "fetch_cost": 841.00,
+        "simulated_delay_ms": 47.05
+    },
+    {
+        "asset_id": "A075",
+        "size_bytes": 664576,
+        "fetch_cost": 649.00,
+        "simulated_delay_ms": 37.45
+    },
+    {
+        "asset_id": "A076",
+        "size_bytes": 635904,
+        "fetch_cost": 621.00,
+        "simulated_delay_ms": 36.05
+    },
+    {
+        "asset_id": "A077",
+        "size_bytes": 567296,
+        "fetch_cost": 554.00,
+        "simulated_delay_ms": 32.70
+    },
+    {
+        "asset_id": "A078",
+        "size_bytes": 745472,
+        "fetch_cost": 728.00,
+        "simulated_delay_ms": 41.40
+    },
+    {
+        "asset_id": "A079",
+        "size_bytes": 823296,
+        "fetch_cost": 804.00,
+        "simulated_delay_ms": 45.20
+    },
+    {
+        "asset_id": "A080",
+        "size_bytes": 625664,
+        "fetch_cost": 611.00,
+        "simulated_delay_ms": 35.55
+    },
+    {
+        "asset_id": "A081",
+        "size_bytes": 912384,
+        "fetch_cost": 891.00,
+        "simulated_delay_ms": 49.55
+    },
+    {
+        "asset_id": "A082",
+        "size_bytes": 88064,
+        "fetch_cost": 86.00,
+        "simulated_delay_ms": 9.30
+    },
+    {
+        "asset_id": "A083",
+        "size_bytes": 229376,
+        "fetch_cost": 224.00,
+        "simulated_delay_ms": 16.20
+    },
+    {
+        "asset_id": "A084",
+        "size_bytes": 258048,
+        "fetch_cost": 252.00,
+        "simulated_delay_ms": 17.60
+    },
+    {
+        "asset_id": "A085",
+        "size_bytes": 379904,
+        "fetch_cost": 371.00,
+        "simulated_delay_ms": 23.55
+    },
+    {
+        "asset_id": "A086",
+        "size_bytes": 945152,
+        "fetch_cost": 923.00,
+        "simulated_delay_ms": 51.15
+    },
+    {
+        "asset_id": "A087",
+        "size_bytes": 232448,
+        "fetch_cost": 227.00,
+        "simulated_delay_ms": 16.35
+    },
+    {
+        "asset_id": "A088",
+        "size_bytes": 146432,
+        "fetch_cost": 143.00,
+        "simulated_delay_ms": 12.15
+    },
+    {
+        "asset_id": "A089",
+        "size_bytes": 497664,
+        "fetch_cost": 486.00,
+        "simulated_delay_ms": 29.30
+    },
+    {
+        "asset_id": "A090",
+        "size_bytes": 148480,
+        "fetch_cost": 145.00,
+        "simulated_delay_ms": 12.25
+    },
+    {
+        "asset_id": "A091",
+        "size_bytes": 856064,
+        "fetch_cost": 836.00,
+        "simulated_delay_ms": 46.80
+    },
+    {
+        "asset_id": "A092",
+        "size_bytes": 960512,
+        "fetch_cost": 938.00,
+        "simulated_delay_ms": 51.90
+    },
+    {
+        "asset_id": "A093",
+        "size_bytes": 408576,
+        "fetch_cost": 399.00,
+        "simulated_delay_ms": 24.95
+    },
+    {
+        "asset_id": "A094",
+        "size_bytes": 403456,
+        "fetch_cost": 394.00,
+        "simulated_delay_ms": 24.70
+    },
+    {
+        "asset_id": "A095",
+        "size_bytes": 627712,
+        "fetch_cost": 613.00,
+        "simulated_delay_ms": 35.65
+    },
+    {
+        "asset_id": "A096",
+        "size_bytes": 328704,
+        "fetch_cost": 321.00,
+        "simulated_delay_ms": 21.05
+    },
+    {
+        "asset_id": "A097",
+        "size_bytes": 532480,
+        "fetch_cost": 520.00,
+        "simulated_delay_ms": 31.00
+    },
+    {
+        "asset_id": "A098",
+        "size_bytes": 131072,
+        "fetch_cost": 128.00,
+        "simulated_delay_ms": 11.40
+    },
+    {
+        "asset_id": "A099",
+        "size_bytes": 274432,
+        "fetch_cost": 268.00,
+        "simulated_delay_ms": 18.40
+    },
+    {
+        "asset_id": "A100",
+        "size_bytes": 292864,
+        "fetch_cost": 286.00,
+        "simulated_delay_ms": 19.30
+    },
+    {
+        "asset_id": "A101",
+        "size_bytes": 918528,
+        "fetch_cost": 897.00,
+        "simulated_delay_ms": 49.85
+    },
+    {
+        "asset_id": "A102",
+        "size_bytes": 443392,
+        "fetch_cost": 433.00,
+        "simulated_delay_ms": 26.65
+    },
+    {
+        "asset_id": "A103",
+        "size_bytes": 659456,
+        "fetch_cost": 644.00,
+        "simulated_delay_ms": 37.20
+    },
+    {
+        "asset_id": "A104",
+        "size_bytes": 588800,
+        "fetch_cost": 575.00,
+        "simulated_delay_ms": 33.75
+    },
+    {
+        "asset_id": "A105",
+        "size_bytes": 244736,
+        "fetch_cost": 239.00,
+        "simulated_delay_ms": 16.95
+    },
+    {
+        "asset_id": "A106",
+        "size_bytes": 325632,
+        "fetch_cost": 318.00,
+        "simulated_delay_ms": 20.90
+    },
+    {
+        "asset_id": "A107",
+        "size_bytes": 870400,
+        "fetch_cost": 850.00,
+        "simulated_delay_ms": 47.50
+    },
+    {
+        "asset_id": "A108",
+        "size_bytes": 742400,
+        "fetch_cost": 725.00,
+        "simulated_delay_ms": 41.25
+    },
+    {
+        "asset_id": "A109",
+        "size_bytes": 467968,
+        "fetch_cost": 457.00,
+        "simulated_delay_ms": 27.85
+    },
+    {
+        "asset_id": "A110",
+        "size_bytes": 473088,
+        "fetch_cost": 462.00,
+        "simulated_delay_ms": 28.10
+    },
+    {
+        "asset_id": "A111",
+        "size_bytes": 894976,
+        "fetch_cost": 874.00,
+        "simulated_delay_ms": 48.70
+    },
+    {
+        "asset_id": "A112",
+        "size_bytes": 290816,
+        "fetch_cost": 284.00,
+        "simulated_delay_ms": 19.20
+    },
+    {
+        "asset_id": "A113",
+        "size_bytes": 936960,
+        "fetch_cost": 915.00,
+        "simulated_delay_ms": 50.75
+    },
+    {
+        "asset_id": "A114",
+        "size_bytes": 968704,
+        "fetch_cost": 946.00,
+        "simulated_delay_ms": 52.30
+    },
+    {
+        "asset_id": "A115",
+        "size_bytes": 144384,
+        "fetch_cost": 141.00,
+        "simulated_delay_ms": 12.05
+    },
+    {
+        "asset_id": "A116",
+        "size_bytes": 210944,
+        "fetch_cost": 206.00,
+        "simulated_delay_ms": 15.30
+    },
+    {
+        "asset_id": "A117",
+        "size_bytes": 346112,
+        "fetch_cost": 338.00,
+        "simulated_delay_ms": 21.90
+    },
+    {
+        "asset_id": "A118",
+        "size_bytes": 654336,
+        "fetch_cost": 639.00,
+        "simulated_delay_ms": 36.95
+    },
+    {
+        "asset_id": "A119",
+        "size_bytes": 362496,
+        "fetch_cost": 354.00,
+        "simulated_delay_ms": 22.70
+    },
+    {
+        "asset_id": "A120",
+        "size_bytes": 751616,
+        "fetch_cost": 734.00,
+        "simulated_delay_ms": 41.70
+    },
+    {
+        "asset_id": "A121",
+        "size_bytes": 1039360,
+        "fetch_cost": 1015.00,
+        "simulated_delay_ms": 55.75
+    },
+    {
+        "asset_id": "A122",
+        "size_bytes": 361472,
+        "fetch_cost": 353.00,
+        "simulated_delay_ms": 22.65
+    },
+    {
+        "asset_id": "A123",
+        "size_bytes": 451584,
+        "fetch_cost": 441.00,
+        "simulated_delay_ms": 27.05
+    },
+    {
+        "asset_id": "A124",
+        "size_bytes": 657408,
+        "fetch_cost": 642.00,
+        "simulated_delay_ms": 37.10
+    },
+    {
+        "asset_id": "A125",
+        "size_bytes": 80896,
+        "fetch_cost": 79.00,
+        "simulated_delay_ms": 8.95
+    },
+    {
+        "asset_id": "A126",
+        "size_bytes": 961536,
+        "fetch_cost": 939.00,
+        "simulated_delay_ms": 51.95
+    },
+    {
+        "asset_id": "A127",
+        "size_bytes": 212992,
+        "fetch_cost": 208.00,
+        "simulated_delay_ms": 15.40
+    },
+    {
+        "asset_id": "A128",
+        "size_bytes": 110592,
+        "fetch_cost": 108.00,
+        "simulated_delay_ms": 10.40
+    },
+    {
+        "asset_id": "A129",
+        "size_bytes": 344064,
+        "fetch_cost": 336.00,
+        "simulated_delay_ms": 21.80
+    },
+    {
+        "asset_id": "A130",
+        "size_bytes": 522240,
+        "fetch_cost": 510.00,
+        "simulated_delay_ms": 30.50
+    },
+    {
+        "asset_id": "A131",
+        "size_bytes": 992256,
+        "fetch_cost": 969.00,
+        "simulated_delay_ms": 53.45
+    },
+    {
+        "asset_id": "A132",
+        "size_bytes": 499712,
+        "fetch_cost": 488.00,
+        "simulated_delay_ms": 29.40
+    },
+    {
+        "asset_id": "A133",
+        "size_bytes": 742400,
+        "fetch_cost": 725.00,
+        "simulated_delay_ms": 41.25
+    },
+    {
+        "asset_id": "A134",
+        "size_bytes": 749568,
+        "fetch_cost": 732.00,
+        "simulated_delay_ms": 41.60
+    },
+    {
+        "asset_id": "A135",
+        "size_bytes": 241664,
+        "fetch_cost": 236.00,
+        "simulated_delay_ms": 16.80
+    },
+    {
+        "asset_id": "A136",
+        "size_bytes": 736256,
+        "fetch_cost": 719.00,
+        "simulated_delay_ms": 40.95
+    },
+    {
+        "asset_id": "A137",
+        "size_bytes": 971776,
+        "fetch_cost": 949.00,
+        "simulated_delay_ms": 52.45
+    },
+    {
+        "asset_id": "A138",
+        "size_bytes": 968704,
+        "fetch_cost": 946.00,
+        "simulated_delay_ms": 52.30
+    },
+    {
+        "asset_id": "A139",
+        "size_bytes": 154624,
+        "fetch_cost": 151.00,
+        "simulated_delay_ms": 12.55
+    },
+    {
+        "asset_id": "A140",
+        "size_bytes": 740352,
+        "fetch_cost": 723.00,
+        "simulated_delay_ms": 41.15
+    },
+    {
+        "asset_id": "A141",
+        "size_bytes": 833536,
+        "fetch_cost": 814.00,
+        "simulated_delay_ms": 45.70
+    },
+    {
+        "asset_id": "A142",
+        "size_bytes": 968704,
+        "fetch_cost": 946.00,
+        "simulated_delay_ms": 52.30
+    },
+    {
+        "asset_id": "A143",
+        "size_bytes": 233472,
+        "fetch_cost": 228.00,
+        "simulated_delay_ms": 16.40
+    },
+    {
+        "asset_id": "A144",
+        "size_bytes": 629760,
+        "fetch_cost": 615.00,
+        "simulated_delay_ms": 35.75
+    },
+    {
+        "asset_id": "A145",
+        "size_bytes": 613376,
+        "fetch_cost": 599.00,
+        "simulated_delay_ms": 34.95
+    },
+    {
+        "asset_id": "A146",
+        "size_bytes": 940032,
+        "fetch_cost": 918.00,
+        "simulated_delay_ms": 50.90
+    },
+    {
+        "asset_id": "A147",
+        "size_bytes": 192512,
+        "fetch_cost": 188.00,
+        "simulated_delay_ms": 14.40
+    },
+    {
+        "asset_id": "A148",
+        "size_bytes": 88064,
+        "fetch_cost": 86.00,
+        "simulated_delay_ms": 9.30
+    },
+    {
+        "asset_id": "A149",
+        "size_bytes": 887808,
+        "fetch_cost": 867.00,
+        "simulated_delay_ms": 48.35
+    },
+    {
+        "asset_id": "A150",
+        "size_bytes": 449536,
+        "fetch_cost": 439.00,
+        "simulated_delay_ms": 26.95
+    },
+    {
+        "asset_id": "A151",
+        "size_bytes": 1005568,
+        "fetch_cost": 982.00,
+        "simulated_delay_ms": 54.10
+    },
+    {
+        "asset_id": "A152",
+        "size_bytes": 618496,
+        "fetch_cost": 604.00,
+        "simulated_delay_ms": 35.20
+    },
+    {
+        "asset_id": "A153",
+        "size_bytes": 802816,
+        "fetch_cost": 784.00,
+        "simulated_delay_ms": 44.20
+    },
+    {
+        "asset_id": "A154",
+        "size_bytes": 908288,
+        "fetch_cost": 887.00,
+        "simulated_delay_ms": 49.35
+    },
+    {
+        "asset_id": "A155",
+        "size_bytes": 656384,
+        "fetch_cost": 641.00,
+        "simulated_delay_ms": 37.05
+    },
+    {
+        "asset_id": "A156",
+        "size_bytes": 818176,
+        "fetch_cost": 799.00,
+        "simulated_delay_ms": 44.95
+    },
+    {
+        "asset_id": "A157",
+        "size_bytes": 258048,
+        "fetch_cost": 252.00,
+        "simulated_delay_ms": 17.60
+    },
+    {
+        "asset_id": "A158",
+        "size_bytes": 201728,
+        "fetch_cost": 197.00,
+        "simulated_delay_ms": 14.85
+    },
+    {
+        "asset_id": "A159",
+        "size_bytes": 1042432,
+        "fetch_cost": 1018.00,
+        "simulated_delay_ms": 55.90
+    },
+    {
+        "asset_id": "A160",
+        "size_bytes": 217088,
+        "fetch_cost": 212.00,
+        "simulated_delay_ms": 15.60
+    },
+    {
+        "asset_id": "A161",
+        "size_bytes": 829440,
+        "fetch_cost": 810.00,
+        "simulated_delay_ms": 45.50
+    },
+    {
+        "asset_id": "A162",
+        "size_bytes": 452608,
+        "fetch_cost": 442.00,
+        "simulated_delay_ms": 27.10
+    },
+    {
+        "asset_id": "A163",
+        "size_bytes": 883712,
+        "fetch_cost": 863.00,
+        "simulated_delay_ms": 48.15
+    },
+    {
+        "asset_id": "A164",
+        "size_bytes": 203776,
+        "fetch_cost": 199.00,
+        "simulated_delay_ms": 14.95
+    },
+    {
+        "asset_id": "A165",
+        "size_bytes": 254976,
+        "fetch_cost": 249.00,
+        "simulated_delay_ms": 17.45
+    },
+    {
+        "asset_id": "A166",
+        "size_bytes": 1040384,
+        "fetch_cost": 1016.00,
+        "simulated_delay_ms": 55.80
+    },
+    {
+        "asset_id": "A167",
+        "size_bytes": 119808,
+        "fetch_cost": 117.00,
+        "simulated_delay_ms": 10.85
+    },
+    {
+        "asset_id": "A168",
+        "size_bytes": 408576,
+        "fetch_cost": 399.00,
+        "simulated_delay_ms": 24.95
+    },
+    {
+        "asset_id": "A169",
+        "size_bytes": 432128,
+        "fetch_cost": 422.00,
+        "simulated_delay_ms": 26.10
+    },
+    {
+        "asset_id": "A170",
+        "size_bytes": 515072,
+        "fetch_cost": 503.00,
+        "simulated_delay_ms": 30.15
+    },
+    {
+        "asset_id": "A171",
+        "size_bytes": 945152,
+        "fetch_cost": 923.00,
+        "simulated_delay_ms": 51.15
+    },
+    {
+        "asset_id": "A172",
+        "size_bytes": 432128,
+        "fetch_cost": 422.00,
+        "simulated_delay_ms": 26.10
+    },
+    {
+        "asset_id": "A173",
+        "size_bytes": 215040,
+        "fetch_cost": 210.00,
+        "simulated_delay_ms": 15.50
+    },
+    {
+        "asset_id": "A174",
+        "size_bytes": 589824,
+        "fetch_cost": 576.00,
+        "simulated_delay_ms": 33.80
+    },
+    {
+        "asset_id": "A175",
+        "size_bytes": 166912,
+        "fetch_cost": 163.00,
+        "simulated_delay_ms": 13.15
+    },
+    {
+        "asset_id": "A176",
+        "size_bytes": 542720,
+        "fetch_cost": 530.00,
+        "simulated_delay_ms": 31.50
+    },
+    {
+        "asset_id": "A177",
+        "size_bytes": 222208,
+        "fetch_cost": 217.00,
+        "simulated_delay_ms": 15.85
+    },
+    {
+        "asset_id": "A178",
+        "size_bytes": 184320,
+        "fetch_cost": 180.00,
+        "simulated_delay_ms": 14.00
+    },
+    {
+        "asset_id": "A179",
+        "size_bytes": 296960,
+        "fetch_cost": 290.00,
+        "simulated_delay_ms": 19.50
+    },
+    {
+        "asset_id": "A180",
+        "size_bytes": 65536,
+        "fetch_cost": 64.00,
+        "simulated_delay_ms": 8.20
+    },
+    {
+        "asset_id": "A181",
+        "size_bytes": 441344,
+        "fetch_cost": 431.00,
+        "simulated_delay_ms": 26.55
+    },
+    {
+        "asset_id": "A182",
+        "size_bytes": 813056,
+        "fetch_cost": 794.00,
+        "simulated_delay_ms": 44.70
+    },
+    {
+        "asset_id": "A183",
+        "size_bytes": 1026048,
+        "fetch_cost": 1002.00,
+        "simulated_delay_ms": 55.10
+    },
+    {
+        "asset_id": "A184",
+        "size_bytes": 669696,
+        "fetch_cost": 654.00,
+        "simulated_delay_ms": 37.70
+    },
+    {
+        "asset_id": "A185",
+        "size_bytes": 600064,
+        "fetch_cost": 586.00,
+        "simulated_delay_ms": 34.30
+    },
+    {
+        "asset_id": "A186",
+        "size_bytes": 992256,
+        "fetch_cost": 969.00,
+        "simulated_delay_ms": 53.45
+    },
+    {
+        "asset_id": "A187",
+        "size_bytes": 261120,
+        "fetch_cost": 255.00,
+        "simulated_delay_ms": 17.75
+    },
+    {
+        "asset_id": "A188",
+        "size_bytes": 753664,
+        "fetch_cost": 736.00,
+        "simulated_delay_ms": 41.80
+    },
+    {
+        "asset_id": "A189",
+        "size_bytes": 109568,
+        "fetch_cost": 107.00,
+        "simulated_delay_ms": 10.35
+    },
+    {
+        "asset_id": "A190",
+        "size_bytes": 303104,
+        "fetch_cost": 296.00,
+        "simulated_delay_ms": 19.80
+    },
+    {
+        "asset_id": "A191",
+        "size_bytes": 848896,
+        "fetch_cost": 829.00,
+        "simulated_delay_ms": 46.45
+    },
+    {
+        "asset_id": "A192",
+        "size_bytes": 825344,
+        "fetch_cost": 806.00,
+        "simulated_delay_ms": 45.30
+    },
+    {
+        "asset_id": "A193",
+        "size_bytes": 688128,
+        "fetch_cost": 672.00,
+        "simulated_delay_ms": 38.60
+    },
+    {
+        "asset_id": "A194",
+        "size_bytes": 270336,
+        "fetch_cost": 264.00,
+        "simulated_delay_ms": 18.20
+    },
+    {
+        "asset_id": "A195",
+        "size_bytes": 212992,
+        "fetch_cost": 208.00,
+        "simulated_delay_ms": 15.40
+    },
+    {
+        "asset_id": "A196",
+        "size_bytes": 326656,
+        "fetch_cost": 319.00,
+        "simulated_delay_ms": 20.95
+    },
+    {
+        "asset_id": "A197",
+        "size_bytes": 913408,
+        "fetch_cost": 892.00,
+        "simulated_delay_ms": 49.60
+    },
+    {
+        "asset_id": "A198",
+        "size_bytes": 780288,
+        "fetch_cost": 762.00,
+        "simulated_delay_ms": 43.10
+    },
+    {
+        "asset_id": "A199",
+        "size_bytes": 624640,
+        "fetch_cost": 610.00,
+        "simulated_delay_ms": 35.50
+    },
+    {
+        "asset_id": "A200",
+        "size_bytes": 703488,
+        "fetch_cost": 687.00,
+        "simulated_delay_ms": 39.35
+    },
+    {
+        "asset_id": "A201",
+        "size_bytes": 1048576,
+        "fetch_cost": 1024.00,
+        "simulated_delay_ms": 56.20
+    },
+    {
+        "asset_id": "A202",
+        "size_bytes": 575488,
+        "fetch_cost": 562.00,
+        "simulated_delay_ms": 33.10
+    },
+    {
+        "asset_id": "A203",
+        "size_bytes": 372736,
+        "fetch_cost": 364.00,
+        "simulated_delay_ms": 23.20
+    },
+    {
+        "asset_id": "A204",
+        "size_bytes": 343040,
+        "fetch_cost": 335.00,
+        "simulated_delay_ms": 21.75
+    },
+    {
+        "asset_id": "A205",
+        "size_bytes": 270336,
+        "fetch_cost": 264.00,
+        "simulated_delay_ms": 18.20
+    },
+    {
+        "asset_id": "A206",
+        "size_bytes": 397312,
+        "fetch_cost": 388.00,
+        "simulated_delay_ms": 24.40
+    },
+    {
+        "asset_id": "A207",
+        "size_bytes": 985088,
+        "fetch_cost": 962.00,
+        "simulated_delay_ms": 53.10
+    },
+    {
+        "asset_id": "A208",
+        "size_bytes": 125952,
+        "fetch_cost": 123.00,
+        "simulated_delay_ms": 11.15
+    },
+    {
+        "asset_id": "A209",
+        "size_bytes": 685056,
+        "fetch_cost": 669.00,
+        "simulated_delay_ms": 38.45
+    },
+    {
+        "asset_id": "A210",
+        "size_bytes": 119808,
+        "fetch_cost": 117.00,
+        "simulated_delay_ms": 10.85
+    },
+    {
+        "asset_id": "A211",
+        "size_bytes": 929792,
+        "fetch_cost": 908.00,
+        "simulated_delay_ms": 50.40
+    },
+    {
+        "asset_id": "A212",
+        "size_bytes": 76800,
+        "fetch_cost": 75.00,
+        "simulated_delay_ms": 8.75
+    },
+    {
+        "asset_id": "A213",
+        "size_bytes": 166912,
+        "fetch_cost": 163.00,
+        "simulated_delay_ms": 13.15
+    },
+    {
+        "asset_id": "A214",
+        "size_bytes": 569344,
+        "fetch_cost": 556.00,
+        "simulated_delay_ms": 32.80
+    },
+    {
+        "asset_id": "A215",
+        "size_bytes": 379904,
+        "fetch_cost": 371.00,
+        "simulated_delay_ms": 23.55
+    },
+    {
+        "asset_id": "A216",
+        "size_bytes": 261120,
+        "fetch_cost": 255.00,
+        "simulated_delay_ms": 17.75
+    },
+    {
+        "asset_id": "A217",
+        "size_bytes": 532480,
+        "fetch_cost": 520.00,
+        "simulated_delay_ms": 31.00
+    },
+    {
+        "asset_id": "A218",
+        "size_bytes": 773120,
+        "fetch_cost": 755.00,
+        "simulated_delay_ms": 42.75
+    },
+    {
+        "asset_id": "A219",
+        "size_bytes": 398336,
+        "fetch_cost": 389.00,
+        "simulated_delay_ms": 24.45
+    },
+    {
+        "asset_id": "A220",
+        "size_bytes": 770048,
+        "fetch_cost": 752.00,
+        "simulated_delay_ms": 42.60
+    },
+    {
+        "asset_id": "A221",
+        "size_bytes": 848896,
+        "fetch_cost": 829.00,
+        "simulated_delay_ms": 46.45
+    },
+    {
+        "asset_id": "A222",
+        "size_bytes": 306176,
+        "fetch_cost": 299.00,
+        "simulated_delay_ms": 19.95
+    },
+    {
+        "asset_id": "A223",
+        "size_bytes": 282624,
+        "fetch_cost": 276.00,
+        "simulated_delay_ms": 18.80
+    },
+    {
+        "asset_id": "A224",
+        "size_bytes": 207872,
+        "fetch_cost": 203.00,
+        "simulated_delay_ms": 15.15
+    },
+    {
+        "asset_id": "A225",
+        "size_bytes": 692224,
+        "fetch_cost": 676.00,
+        "simulated_delay_ms": 38.80
+    },
+    {
+        "asset_id": "A226",
+        "size_bytes": 387072,
+        "fetch_cost": 378.00,
+        "simulated_delay_ms": 23.90
+    },
+    {
+        "asset_id": "A227",
+        "size_bytes": 783360,
+        "fetch_cost": 765.00,
+        "simulated_delay_ms": 43.25
+    },
+    {
+        "asset_id": "A228",
+        "size_bytes": 604160,
+        "fetch_cost": 590.00,
+        "simulated_delay_ms": 34.50
+    },
+    {
+        "asset_id": "A229",
+        "size_bytes": 999424,
+        "fetch_cost": 976.00,
+        "simulated_delay_ms": 53.80
+    },
+    {
+        "asset_id": "A230",
+        "size_bytes": 126976,
+        "fetch_cost": 124.00,
+        "simulated_delay_ms": 11.20
+    },
+    {
+        "asset_id": "A231",
+        "size_bytes": 676864,
+        "fetch_cost": 661.00,
+        "simulated_delay_ms": 38.05
+    },
+    {
+        "asset_id": "A232",
+        "size_bytes": 70656,
+        "fetch_cost": 69.00,
+        "simulated_delay_ms": 8.45
+    },
+    {
+        "asset_id": "A233",
+        "size_bytes": 769024,
+        "fetch_cost": 751.00,
+        "simulated_delay_ms": 42.55
+    },
+    {
+        "asset_id": "A234",
+        "size_bytes": 982016,
+        "fetch_cost": 959.00,
+        "simulated_delay_ms": 52.95
+    },
+    {
+        "asset_id": "A235",
+        "size_bytes": 857088,
+        "fetch_cost": 837.00,
+        "simulated_delay_ms": 46.85
+    },
+    {
+        "asset_id": "A236",
+        "size_bytes": 997376,
+        "fetch_cost": 974.00,
+        "simulated_delay_ms": 53.70
+    },
+    {
+        "asset_id": "A237",
+        "size_bytes": 710656,
+        "fetch_cost": 694.00,
+        "simulated_delay_ms": 39.70
+    },
+    {
+        "asset_id": "A238",
+        "size_bytes": 413696,
+        "fetch_cost": 404.00,
+        "simulated_delay_ms": 25.20
+    },
+    {
+        "asset_id": "A239",
+        "size_bytes": 216064,
+        "fetch_cost": 211.00,
+        "simulated_delay_ms": 15.55
+    },
+    {
+        "asset_id": "A240",
+        "size_bytes": 224256,
+        "fetch_cost": 219.00,
+        "simulated_delay_ms": 15.95
+    }
+]
